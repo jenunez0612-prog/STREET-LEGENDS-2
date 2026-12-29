@@ -1,0 +1,6 @@
+{
+  "name": "Street Legends: Rise to the Top",
+  "description": "Videojuego 3D de carreras callejeras optimizado para móvil y escritorio con físicas avanzadas, progresión profesional, personalización visual y mejoras mecánicas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

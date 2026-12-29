@@ -1,0 +1,15 @@
+{
+  "appId": "com.streetlegends.game",
+  "appName": "Street Legends",
+  "webDir": "dist",
+  "backgroundColor": "#0a0b0e",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0a0b0e",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
